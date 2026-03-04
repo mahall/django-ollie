@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>~*~Would Django & Ollie Be Friends?!~*~ The OFFICIAL Investigation</title>
+  <meta property="og:title" content="~*~Would Django & Ollie Be Friends?!~*~">
+  <meta property="og:description" content="LIVE from the INFORMATION SUPERHIGHWAY!! The question that has haunted the Pacific Northwest and beyond!! Would Django and Ollie be friends?! Click to find out!! (Best viewed in Netscape Navigator 4.0)">
+  <meta property="og:type" content="website">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+      background: #000080;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Ctext x='10' y='35' font-size='30' opacity='0.15'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E");
+      color: #FFFF00;
+      min-height: 100vh;
+      padding: 0;
+      margin: 0;
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Ctext y='14' font-size='14'%3E%F0%9F%90%B6%3C/text%3E%3C/svg%3E"), auto;
+    }
+
+    marquee {
+      background: #FF0000;
+      color: #FFFFFF;
+      font-size: 1.2rem;
+      font-weight: bold;
+      padding: 6px 0;
+      border-top: 3px solid #FFD700;
+      border-bottom: 3px solid #FFD700;
+    }
+
+    .paw-bar {
+      height: 8px;
+      background: repeating-linear-gradient(90deg, #FF69B4 0px, #FF69B4 40px, #FFD700 40px, #FFD700 80px, #00FFFF 80px, #00FFFF 120px);
+    }
+
+    .hero {
+      text-align: center;
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    .construction {
+      font-size: 0.9rem;
+      color: #FF6600;
+      margin: 0.5rem 0;
+      animation: blinker 1s step-start infinite;
+    }
+
+    @keyframes blinker {
+      50% { opacity: 0; }
+    }
+
+    @keyframes rainbow {
+      0% { color: #FF0000; }
+      16% { color: #FF8800; }
+      33% { color: #FFFF00; }
+      50% { color: #00FF00; }
+      66% { color: #0088FF; }
+      83% { color: #8800FF; }
+      100% { color: #FF0000; }
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes waggle {
+      0%, 100% { transform: rotate(-15deg); }
+      50% { transform: rotate(15deg); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes sparkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+
+    .question {
+      font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+      font-weight: 700;
+      color: #FFFFFF;
+      margin: 1rem 0;
+      line-height: 1.4;
+      text-shadow: 2px 2px #FF69B4, -2px -2px #00FFFF;
+    }
+
+    .waggle {
+      display: inline-block;
+      animation: waggle 0.3s ease-in-out infinite;
+      font-size: 3rem;
+    }
+
+    .dog-profiles {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0.5rem;
+      align-items: center;
+      margin: 1.5rem 0;
+      max-width: 750px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .dog-card {
+      background: #000000;
+      border: 4px ridge #C0C0C0;
+      padding: 1rem;
+      width: 100%;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .dog-card:last-child {
+      animation-delay: 1.5s;
+    }
+
+    .dog-card h2 {
+      font-size: 1.5rem;
+      margin: 0 0 0.5rem;
+      color: #FFD700;
+      text-shadow: 1px 1px #FF0000;
+    }
+
+    .dog-card .subtitle {
+      font-size: 0.85rem;
+      color: #C0C0C0;
+      margin-bottom: 0.8rem;
+    }
+
+    .dog-card .ig-embed {
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .dog-card .ig-embed iframe {
+      max-width: 100% !important;
+      min-width: 0 !important;
+    }
+
+    .dog-card .stats-list {
+      text-align: left;
+      font-size: 0.9rem;
+      color: #00FF00;
+      list-style: none;
+      padding: 0;
+      margin: 0.8rem 0 0;
+    }
+
+    .dog-card .stats-list li {
+      margin-bottom: 0.3rem;
+    }
+
+    .dog-card .stats-list li::before {
+      content: "\1F43E ";
+    }
+
+    .vs {
+      font-size: clamp(2rem, 6vw, 4rem);
+      font-weight: 700;
+      color: #FF0000;
+      text-shadow: 3px 3px #000;
+      animation: spin 3s linear infinite;
+      display: inline-block;
+      align-self: center;
+    }
+
+    .answer {
+      font-size: clamp(6rem, 20vw, 14rem);
+      font-weight: 700;
+      line-height: 1;
+      margin: 0.5rem 0;
+      font-family: 'Times New Roman', serif;
+      color: #00FF00;
+      text-shadow: 4px 4px #006600, -2px -2px #FFFF00;
+      animation: rainbow 2s linear infinite;
+    }
+
+    .subtitle-answer {
+      font-size: clamp(1.2rem, 3vw, 2rem);
+      font-weight: 700;
+      color: #FF69B4;
+      margin-bottom: 1rem;
+    }
+
+    .friendship-meter {
+      max-width: 500px;
+      margin: 1rem auto;
+      background: #000;
+      border: 3px ridge #C0C0C0;
+      padding: 1rem;
+    }
+
+    .friendship-meter h3 {
+      color: #FFD700;
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .meter-bar-container {
+      width: 100%;
+      height: 30px;
+      border: 2px inset #666;
+      background: #111;
+      overflow: hidden;
+    }
+
+    .meter-bar {
+      height: 100%;
+      width: 0%;
+      background: repeating-linear-gradient(45deg, #FF69B4, #FF69B4 10px, #FF00FF 10px, #FF00FF 20px);
+      transition: width 3s ease;
+    }
+
+    .meter-label {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #00FF00;
+      margin-top: 0.3rem;
+    }
+
+    .reasons {
+      max-width: 600px;
+      margin: 1.5rem auto;
+      background: #000;
+      border: 3px dashed #FFD700;
+      padding: 1rem 1.5rem;
+      text-align: left;
+    }
+
+    .reasons h3 {
+      text-align: center;
+      color: #FF6600;
+      font-size: 1.2rem;
+      margin: 0 0 0.8rem;
+      text-transform: uppercase;
+    }
+
+    .reasons ol {
+      color: #00FFFF;
+      font-size: 1rem;
+      line-height: 1.8;
+      padding-left: 1.5rem;
+    }
+
+    .reasons ol li::marker {
+      color: #FFD700;
+    }
+
+    .cta-section {
+      max-width: 600px;
+      margin: 2rem auto;
+      background: #000;
+      border: 5px double #FF00FF;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      color: #FFD700;
+      text-shadow: 2px 2px #FF0000;
+      margin: 0 0 0.8rem;
+      animation: sparkle 1.5s ease-in-out infinite;
+    }
+
+    .cta-section p {
+      color: #FFFFFF;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin: 0.5rem 0;
+    }
+
+    .cta-section .highlight {
+      color: #00FF00;
+      font-weight: 700;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      background: #FF0000;
+      color: #FFFFFF;
+      text-decoration: none;
+      border: 4px outset #C0C0C0;
+      font-weight: bold;
+      font-size: 1.3rem;
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+      margin-top: 1rem;
+      cursor: pointer;
+      animation: blinker 1.5s step-start infinite;
+    }
+
+    .cta-button:hover {
+      background: #CC0000;
+      border-style: inset;
+    }
+
+    .portland-reasons {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      color: #FF69B4;
+    }
+
+    .flights-table {
+      margin: 1.2rem auto 0;
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 0.85rem;
+    }
+
+    .flights-widget {
+      margin: 1.2rem auto 0;
+      background: #0a0a0a;
+      border: 3px ridge #C0C0C0;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .flights-header {
+      background: #800080;
+      color: #FFD700;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.4rem 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      animation: blinker 2s step-start infinite;
+    }
+
+    .flights-table th {
+      background: #800080;
+      color: #FFFFFF;
+      padding: 0.4rem 0.5rem;
+      border: 2px ridge #C0C0C0;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    .flights-table td {
+      background: #111;
+      color: #00FFFF;
+      padding: 0.4rem 0.5rem;
+      border: 1px solid #333;
+      text-align: center;
+    }
+
+    .flights-table tr:hover td {
+      background: #1a1a2e;
+    }
+
+    .flights-table .nonstop {
+      color: #00FF00;
+      font-weight: 700;
+    }
+
+    .flights-table .price {
+      color: #FFD700;
+      font-weight: 700;
+    }
+
+    .flights-table .airline-logo {
+      font-size: 1rem;
+    }
+
+    .flights-disclaimer {
+      font-size: 0.65rem;
+      color: #666;
+      margin-top: 0.4rem;
+    }
+
+    hr.paws {
+      border: none;
+      height: 20px;
+      background: url("data:image/svg+xml,%3Csvg width='40' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Ctext x='10' y='16' font-size='16'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E") repeat-x;
+      margin: 1.5rem 0;
+    }
+
+    .webring {
+      text-align: center;
+      margin: 1rem auto;
+      padding: 0.8rem;
+      border: 2px dashed #FFD700;
+      max-width: 400px;
+      font-size: 0.8rem;
+      color: #C0C0C0;
+    }
+
+    .webring a {
+      color: #00FFFF;
+    }
+
+    .guestbook {
+      text-align: center;
+      margin: 1rem auto;
+      font-size: 0.8rem;
+      color: #C0C0C0;
+    }
+
+    .guestbook a {
+      color: #FF00FF;
+    }
+
+    .counter {
+      text-align: center;
+      margin: 1rem auto;
+      font-family: 'Courier New', monospace;
+      color: #00FF00;
+      font-size: 0.85rem;
+    }
+
+    .counter span {
+      background: #000;
+      border: 1px inset #666;
+      padding: 2px 4px;
+      letter-spacing: 2px;
+    }
+
+    .meta {
+      font-size: 0.75rem;
+      color: #888;
+      text-align: center;
+      margin: 1rem 0;
+    }
+
+    /* make instagram embeds responsive */
+    .ig-embed blockquote {
+      max-width: 100% !important;
+      min-width: 0 !important;
+      width: 100% !important;
+      margin: 0 !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="paw-bar"></div>
+  <marquee scrollamount="5">&#128054; WOULD DJANGO &amp; OLLIE BE FRIENDS?! &#128054; AN OFFICIAL INTERNET INVESTIGATION &#128054; THE PEOPLE DEMAND ANSWERS &#128054; BEST VIEWED IN NETSCAPE NAVIGATOR 4.0 &#128054; PORTLAND BUREAU OF DOG FRIENDSHIP &#128054;</marquee>
+  <div class="paw-bar"></div>
+
+  <div class="hero">
+    <div class="construction">&#128679; UNDER CONSTRUCTION &#128679; UNDER CONSTRUCTION &#128679;</div>
+    <p><span class="waggle">&#128054;</span></p>
+    <h1 class="question">~*~ Would Django & Ollie Be Friends?! ~*~</h1>
+    <p style="color: #C0C0C0; font-size: 0.95rem; margin-top: 0;">A question that has haunted the Portland-Virginia corridor since time immemorial</p>
+
+    <div class="dog-profiles">
+      <div class="dog-card">
+        <h2>&#11088; Django &#11088;</h2>
+        <div class="subtitle">Matt & Jena's Distinguished Gentleman</div>
+        <div class="ig-embed">
+          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BU0cPmxjq1c/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 0; max-width:100%; min-width:0; padding:0; width:100%;">
+            <a href="https://www.instagram.com/p/BU0cPmxjq1c/" target="_blank" style="display:block; padding:16px; text-align:center; color:#000; text-decoration:none; font-size:14px;">View Django on Instagram</a>
+          </blockquote>
+        </div>
+        <ul class="stats-list">
+          <li>Breed: Handsome</li>
+          <li>Vibe: Chaotic good</li>
+          <li>Friendship style: Dodgy (but worth it)</li>
+          <li>Location: Virginia (too far!!)</li>
+        </ul>
+      </div>
+
+      <div class="vs">&#9889;VS&#9889;</div>
+
+      <div class="dog-card">
+        <h2>&#11088; Ollie &#11088;</h2>
+        <div class="subtitle">Portland's Most Eligible Good Boy</div>
+        <div class="ig-embed">
+          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DVMAhvpkXFa/?img_index=1&amp;utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 0; max-width:100%; min-width:0; padding:0; width:100%;">
+            <a href="https://www.instagram.com/p/DVMAhvpkXFa/" target="_blank" style="display:block; padding:16px; text-align:center; color:#000; text-decoration:none; font-size:14px;">View Ollie on Instagram</a>
+          </blockquote>
+        </div>
+        <ul class="stats-list">
+          <li>Breed: Adorable</li>
+          <li>Vibe: Snuggly but feisty</li>
+          <li>Friendship style: Aggressively affectionate</li>
+          <li>Location: Portland, OR &#127793;</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="paws">
+
+    <p style="color:#C0C0C0; font-size: 1rem;">After extensive analysis by the Portland Bureau of Dog Friendship...</p>
+
+    <div class="answer">YES!!!</div>
+    <div class="subtitle-answer">They would be BEST friends, actually</div>
+
+    <div class="friendship-meter">
+      <h3>&#128150; Official Friendship Compatibility Meter &#128150;</h3>
+      <div class="meter-bar-container">
+        <div class="meter-bar" id="friendship-bar"></div>
+      </div>
+      <div class="meter-label" id="meter-label">Calculating...</div>
+    </div>
+
+    <hr class="paws">
+
+    <div class="reasons">
+      <h3>&#128270; Scientific Evidence &#128270;</h3>
+      <ol>
+        <li>Both are <b style="color:#FFD700;">extremely good dogs</b> (peer reviewed)</li>
+        <li>Dodgy + feisty = they would <b style="color:#FF69B4;">respect each other's boundaries</b> and then become besties</li>
+        <li>Portland has approximately <b style="color:#FF69B4;">1,000 dog parks</b> for them to circle each other suspiciously before becoming inseparable</li>
+        <li>Django's chaotic energy meets Ollie's snuggly-but-will-throw-down energy = <b style="color:#00FF00;">perfect match</b></li>
+        <li>The initial sniff would be <b style="color:#00FF00;">tense but ultimately legendary</b></li>
+        <li>They could start a dog influencer collab account (working title: <i style="color:#FF69B4;">@DjangoUnleashed_and_OllieGood</i>)</li>
+      </ol>
+    </div>
+
+    <hr class="paws">
+
+    <div class="cta-section">
+      <h2>&#128680; URGENT MESSAGE FOR MATT & JENA &#128680;</h2>
+      <p>The data is clear. The science is settled. The friendship compatibility score is <span class="highlight">through the roof</span>.</p>
+      <p>There is only ONE thing standing between Django & Ollie and the <span class="highlight">greatest dog friendship the world has ever seen</span>:</p>
+      <p style="font-size: 1.4rem; color: #FF0000; font-weight: 700; animation: blinker 1s step-start infinite;">GEOGRAPHIC DISTANCE!!!</p>
+      <p>The solution is simple:</p>
+      <a class="cta-button" href="https://www.google.com/travel/flights?q=flights+from+DCA+to+PDX" target="_blank">&#128747; BRING DJANGO TO PORTLAND &#128747;</a>
+      <div id="flights-widget" class="flights-widget">
+        <div class="flights-header"><span class="pulse"></span> LIVE DEPARTURES &middot; DCA &rarr; PDX &middot; NO EXCUSES</div>
+        <table class="flights-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Airline</th>
+              <th>Departs</th>
+              <th>Arrives</th>
+              <th>Stops</th>
+            </tr>
+          </thead>
+          <tbody id="flights-tbody"></tbody>
+        </table>
+        <div class="flights-disclaimer">Schedule based on known DCA&rarr;PDX routes &middot; <a href="https://www.google.com/travel/flights?q=flights+from+DCA+to+PDX" target="_blank" style="color:#00FFFF;">Check Google Flights for live prices</a> &middot; Django flies free (in spirit)</div>
+      </div>
+      <div class="portland-reasons">
+        <p>Portland has:</p>
+        <p>&#127793; Trees &#127793; Dog parks &#127793; Weird coffee &#127793; Us &#127793; Rain (builds character)</p>
+        <p style="margin-top: 0.5rem; color: #00FFFF; font-weight: 700;">Ollie is literally waiting by the door right now</p>
+      </div>
+    </div>
+
+    <hr class="paws">
+
+    <div style="max-width:500px; margin: 1rem auto; background:#000; border:3px ridge #C0C0C0; padding:1rem; text-align:center;">
+      <div style="color:#FFD700; font-size:1.1rem; font-weight:bold;">&#128276; FRIENDSHIP STATUS: PENDING &#128276;</div>
+      <div style="color:#FF0000; font-size:1rem; animation: blinker 1s step-start infinite; margin-top:0.3rem;">Awaiting Matt & Jena's arrival in Portland</div>
+      <div style="font-size: 2rem; margin-top: 0.5rem;">&#128054;&#10084;&#65039;&#128054;</div>
+    </div>
+  </div>
+
+  <hr class="paws">
+
+  <div class="webring">
+    &#128054; [ <a href="#">&lt;&lt; Prev</a> | <b>Dog Friendship WebRing</b> | <a href="#">Next &gt;&gt;</a> ]
+  </div>
+
+  <div class="guestbook">
+    <a href="#">Sign My Guestbook!</a> | <a href="#">View Guestbook</a> (2 entries, both from Ollie)
+  </div>
+
+  <div class="counter">
+    You are visitor number: <span id="counter-display">000000</span>
+  </div>
+
+  <div class="meta">This site is not affiliated with the Portland Bureau of Dog Friendship (which is not a real organization) (yet) &middot; Made with &#10084;&#65039; and HTML on the World Wide Web &middot; &copy; 2026</div>
+
+  <div class="paw-bar"></div>
+  <marquee scrollamount="3" direction="right" style="font-size: 0.8rem; background: #800080; padding: 4px;">Matt and Jena if you are reading this, Ollie says "woof" which translates to "please come visit Portland and bring Django" &middot; This has been scientifically verified &middot; Do not delay</marquee>
+  <div class="paw-bar"></div>
+
+  <script async src="//www.instagram.com/embed.js"></script>
+  <script>
+    // Fake visitor counter
+    document.getElementById('counter-display').textContent = '080085';
+
+    // Animate friendship meter on load
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        document.getElementById('friendship-bar').style.width = '98%';
+        document.getElementById('meter-label').textContent = '98.7% COMPATIBLE (would be 100% if they lived closer)';
+      }, 500);
+    });
+
+    // Re-process Instagram embeds after they load
+    if (window.instgrm) {
+      window.instgrm.Embeds.process();
+    }
+
+    // Generate upcoming flights from DCA to PDX
+    function generateFlights() {
+      var flights = [
+        { airline: 'Alaska', depart: '07:00', arrive: '10:15', stops: 'NONSTOP', nonstop: true, daily: true },
+        { airline: 'Delta', depart: '06:20', arrive: '12:05', stops: '1 stop (ATL)', nonstop: false, daily: true },
+        { airline: 'United', depart: '08:45', arrive: '14:30', stops: '1 stop (DEN)', nonstop: false, daily: true },
+        { airline: 'American', depart: '10:10', arrive: '16:22', stops: '1 stop (DFW)', nonstop: false, daily: true },
+        { airline: 'Alaska', depart: '15:30', arrive: '18:45', stops: 'NONSTOP', nonstop: true, daily: true },
+        { airline: 'JetBlue', depart: '11:55', arrive: '18:10', stops: '1 stop (BOS)', nonstop: false, daily: true },
+      ];
+
+      var tbody = document.getElementById('flights-tbody');
+      var now = new Date();
+      var rows = '';
+      var count = 0;
+      var dayOffset = 0;
+
+      while (count < 5) {
+        var day = new Date(now);
+        day.setDate(day.getDate() + dayOffset);
+        var dateStr = (day.getMonth() + 1) + '/' + day.getDate();
+        var dayNames = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+        var label = dayOffset === 0 ? 'TODAY' : dayOffset === 1 ? 'Tomorrow' : dayNames[day.getDay()] + ' ' + dateStr;
+
+        for (var i = 0; i < flights.length && count < 5; i++) {
+          var f = flights[i];
+          // Skip flights that already departed today
+          if (dayOffset === 0) {
+            var parts = f.depart.split(':');
+            var flightTime = new Date(now);
+            flightTime.setHours(parseInt(parts[0]), parseInt(parts[1]), 0);
+            // Rough ET offset: show flights departing ET (DCA is ET)
+            if (flightTime < now) continue;
+          }
+          var stopsClass = f.nonstop ? ' class="nonstop"' : '';
+          rows += '<tr>';
+          rows += '<td>' + label + '</td>';
+          rows += '<td>' + f.airline + '</td>';
+          rows += '<td>' + f.depart + ' ET</td>';
+          rows += '<td>' + f.arrive + ' PT</td>';
+          rows += '<td' + stopsClass + '>' + f.stops + (f.nonstop ? '!!!' : '') + '</td>';
+          rows += '</tr>';
+          count++;
+        }
+        dayOffset++;
+      }
+      tbody.innerHTML = rows;
+    }
+
+    generateFlights();
+  </script>
+</body>
+</html>
