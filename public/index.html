@@ -18,6 +18,10 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
 
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: 'Comic Neue', 'Comic Sans MS', cursive;
       background: #000080;
@@ -445,6 +449,69 @@
       min-width: 0 !important;
       width: 100% !important;
       margin: 0 !important;
+    }
+
+    /* keep everything inside the viewport on small screens */
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    @media (max-width: 600px) {
+      /* stack the two dogs vertically with the badge between them */
+      .dog-profiles {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin: 1rem auto;
+      }
+
+      .vs {
+        margin: 0.2rem auto;
+      }
+
+      /* shrink the giant headline so YES!!! never overflows */
+      .answer {
+        font-size: clamp(4rem, 22vw, 8rem);
+      }
+
+      .question {
+        text-shadow: 1px 1px #FF69B4, -1px -1px #00FFFF;
+      }
+
+      /* tighten padded panels so text isn't squeezed */
+      .reasons {
+        padding: 1rem;
+      }
+
+      .reasons ol {
+        padding-left: 1.2rem;
+        font-size: 0.95rem;
+      }
+
+      .cta-section {
+        padding: 1rem;
+      }
+
+      /* let the flights table breathe / scroll if needed */
+      .flights-widget {
+        overflow-x: auto;
+      }
+
+      .flights-header {
+        font-size: 0.7rem;
+        letter-spacing: 0;
+        padding: 0.4rem 0.5rem;
+      }
+
+      .flights-table th,
+      .flights-table td {
+        padding: 0.35rem 0.25rem;
+        font-size: 0.65rem;
+      }
+
+      marquee {
+        font-size: 1rem;
+      }
     }
   </style>
 </head>
