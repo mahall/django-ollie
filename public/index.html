@@ -443,6 +443,56 @@
       margin: 1rem 0;
     }
 
+    .footage {
+      max-width: 360px;
+      margin: 1.5rem auto;
+      background: #000;
+      border: 5px double #00FFFF;
+      padding: 0.6rem;
+      text-align: center;
+    }
+
+    .footage .player-header {
+      background: #000080;
+      color: #00FF00;
+      font-family: 'Courier New', monospace;
+      font-size: 0.72rem;
+      padding: 0.3rem 0.4rem;
+      border: 2px inset #666;
+      text-align: left;
+      margin-bottom: 0.5rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .footage .player-header .rec {
+      color: #FF0000;
+      font-weight: 700;
+      animation: blinker 1s step-start infinite;
+    }
+
+    .footage video {
+      width: 100%;
+      display: block;
+      border: 2px inset #666;
+      background: #000;
+    }
+
+    .footage .caption {
+      color: #FFD700;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-top: 0.5rem;
+    }
+
+    .footage .buffering {
+      color: #00FFFF;
+      font-family: 'Courier New', monospace;
+      font-size: 0.68rem;
+      margin-top: 0.3rem;
+    }
+
     /* make instagram embeds responsive */
     .ig-embed blockquote {
       max-width: 100% !important;
@@ -577,6 +627,18 @@
         <div class="meter-bar" id="friendship-bar"></div>
       </div>
       <div class="meter-label" id="meter-label">Calculating...</div>
+    </div>
+
+    <hr class="paws">
+
+    <div class="footage">
+      <div class="player-header"><span class="rec">&#9679;REC</span> &middot; NOW STREAMING &middot; RealVideo&trade; &middot; 56k MODEM WARNING</div>
+      <video controls playsinline preload="metadata" poster="django-ollie-poster.jpg">
+        <source src="django-ollie.mp4" type="video/mp4">
+        Your browser does not support streaming video. Please upgrade to Netscape Navigator 4.0.
+      </video>
+      <div class="caption">&#128250; EXCLUSIVE FOOTAGE: The historic summit, caught on tape &#128250;</div>
+      <div class="buffering">Buffering... [&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;] 100% &middot; Best viewed with RealPlayer G2</div>
     </div>
 
     <hr class="paws">
